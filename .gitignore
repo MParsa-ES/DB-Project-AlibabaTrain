@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw collected data
+phase2/data/raw/*
+
+# Processed datasets
+phase2/data/processed/*
+
+# Keep directory structure
+!phase2/data/raw/.gitkeep
+!phase2/data/processed/.gitkeep
+
+# Log files
+phase2/logs/*
+!phase2/logs/.gitkeep
+*.log
+
+# Excel temporary files
+~$*.xlsx
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local database credentials
+database.ini
+credentials.json
