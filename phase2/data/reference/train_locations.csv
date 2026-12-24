@@ -1,0 +1,129 @@
+﻿code,name_fa,domain_code,is_popular,train_domain_code,priority
+122001,تهران,THR,True,1,100
+122061,مشهد,MHD,True,191,90
+122072,یزد,AZD,True,219,80
+122014,بندرعباس,BND,True,37,70
+122054,قم,QUM,True,161,60
+122021,تبریز,TBZ,True,55,50
+122057,کرمان,KER,True,167,40
+122081,شیراز,SYZ,True,255,30
+122010,اهواز,AWZ,True,25,20
+122008,اصفهان,IFN,True,21,10
+122104,آب نیل,ABNIL,False,90016,0
+122120,سنخواست,SANKHAST,False,120,0
+122093,آباده,ABADEH,False,337,0
+122002,آبگرم,ABGARM,False,4,0
+122003,آبیک,ABYEK,False,7,0
+122004,آتش بغ,ATASHBAG,False,9,0
+122074,آزادور,AZADVAR,False,224,0
+12012308,احمدآباد,AHMADABAD,False,10,0
+122005,اراک,AJK,False,14,0
+122086,اردکان,ARDKAN,False,261,0
+122102,ارسنجان,ARSANJAN,False,510,0
+184343,ارومیه,OMH,False,448,0
+122007,ازنا,AZNA,False,18,0
+12012314,اسفراین,ESFRYN,False,20,0
+122090,اسلامشهر,ESLMSHAR,False,301,0
+122097,اقلید,EGHLID,False,387,0
+122018,الوند,ALVAND,False,51,0
+12012312,امروان,AMREVAN,False,22,0
+122009,اندیمشک,ANDMESHK,False,24,0
+122011,بادرود,BADROOD,False,28,0
+122012,بافق,BAFGH,False,30,0
+122096,بجستان,BJSTAN,False,383,0
+12012318,بستان آباد,BOSTANABAD,False,76,0
+122089,بم,BXR,False,299,0
+122013,بندرترکمن,BNDTRKMN,False,36,0
+122075,بهاباد,BAHABAD,False,226,0
+122015,بیابانک,BIABANAK,False,43,0
+122016,بیشه,BISHE,False,44,0
+122098,پرند,PARAND,False,401,0
+122017,پل سفید,POLSEFID,False,50,0
+122019,پیشوا,PISHVA,False,53,0
+122020,تاکستان,TAKESTAN,False,54,0
+122022,تپه سفید,TAPESFID,False,56,0
+122080,تربت حیدریه,TRBTHDR,False,251,0
+122103,تربیت معلم,TARBIATMOALEM,False,912,0
+122023,تنگ هفت,TANGHAFT,False,59,0
+122024,جاجرم,JAJARM,False,61,0
+122073,جلفا,JOLFA,False,221,0
+122094,جمکران,JMKRN,False,351,0
+122025,جوین,JOVIN,False,62,0
+122026,چمسنگر,CHAMSNGR,False,66,0
+122513,خاش,KHS,False,513,0
+122143,خاوران(تبريز),KHT,False,143,0
+122027,خراسانک,KHORASAN,False,69,0
+122028,خرم پی,KHORMPEY,False,70,0
+122029,خرم دره,KHORAMDR,False,71,0
+122030,خرمشهر,KHORMSHR,False,72,0
+122095,خواف,KHAF,False,369,0
+122031,دامغان,DAMGHAN,False,75,0
+122032,دورود,DORUD,False,78,0
+122088,رازی,RAZI,False,285,0
+184344,رشت,RASHT,False,451,0
+122085,زاهدان,ZAH,False,259,0
+122033,زرند,ZARAND,False,92,0
+122034,زرین دشت,ZARINDSH,False,96,0
+122035,زنجان,JWN,False,97,0
+122077,زواره,ZAVRE,False,239,0
+122036,ساری,SRY,False,100,0
+184342,ساوه,SAVEH,False,65,0
+122037,سبزوار,AFZ,False,105,0
+122038,سپیددشت,SEPIDASH,False,106,0
+122076,سرخس,CKT,False,234,0
+122083,سعادت شهر,SADATSHAHR,False,257,0
+122039,سلماس,SOLMAS,False,115,0
+122040,سمنان,SEMNAN,False,116,0
+122042,سهند,ACP,False,123,0
+12012317,سوادکوه,SAVADKOUH,False,121,0
+122043,سیرجان,SYJ,False,125,0
+122044,سیمین دشت,SIMINDSH,False,128,0
+122045,شازند,SHAZAND,False,129,0
+122046,شاهرود,RUD,False,130,0
+122047,شرفخانه,SHARAFKHANE,False,133,0
+122087,شهرضا,SHAHRREZA,False,264,0
+12012310,شهرکرد,SHKORD,False,600,0
+122049,شوش,SHOUSH,False,135,0
+122048,شوشتر,SHOSHTAR,False,134,0
+122050,شیرگاه,SHIRGAH,False,144,0
+122084,صفاشهر,SAFASHAHR,False,258,0
+122092,طبس,TCX,False,311,0
+184345,عجب شیر,AJABSHIR,False,148,0
+12012313,عمروان,AMRAVAN,False,147,0
+122101,فهرج,FAHRAJ,False,509,0
+12012311,فیروزان,FIROUZAN,False,40,0
+122051,فیروزکوه,FIRUZKUH,False,154,0
+122052,قائمشهر,GHAEMSHR,False,156,0
+122053,قزوین,GZW,False,160,0
+122099,کارون,KARUN,False,403,0
+122055,کاشان,KASHAN,False,162,0
+122056,کرج,QKC,False,165,0
+122063,کرمانشاه,KERSHAH,False,195,0
+122058,گرگان,GBT,False,175,0
+122059,گرمسار,GARMSAR,False,176,0
+122091,ماهشهر,MAHSHAHR,False,302,0
+12012315,مبارکه بافق,MOBARAKEBAFGH,False,16,0
+122078,محمدیه,MHMADIE,False,249,0
+122060,مراغه,MARAGEH,False,189,0
+122082,مرودشت,MARVDASHT,False,256,0
+122006,ملایر,MALAYER,False,15,0
+122062,مهاباد,MAHABAD,False,194,0
+122079,میاندوآب,MIANDOAB,False,250,0
+122064,میانه,MIANEH,False,197,0
+122065,میبد,MEYBOD,False,198,0
+122100,نخجوان,NAKHJAVAN,False,507,0
+122066,نقاب,NEGAB,False,202,0
+122067,نیشابور,NEYSHABR,False,206,0
+122070,هشتگرد,HASHTGER,False,215,0
+122071,هفت تپه,HAFTTAPE,False,216,0
+122041,همدان,HMD,False,117,0
+122068,ورامین,VARAMIN,False,209,0
+518,شرق تهران (ورامین),EVARAMIN,False,518,0
+122069,ورسک,VERESK,False,212,0
+122300,سنندج,SNNDJ,False,300,0
+12234,بکران,BAKRAN,False,34,0
+122512,کربلا,KARBALA,False,512,0
+12012309,وان,VAN,False,295,0
+12013430,نائین,NAEEN,False,225,0
+12013431,مهریز,MEHRIZ,False,500266,0
+12013432,اردبیل,ADU,False,452,0
