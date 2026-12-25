@@ -86,8 +86,6 @@ CREATE TEMP TABLE bulk_trip ON COMMIT DROP AS
 SELECT plan.n,trip.trip_id,trip.train_id,plan.cost_rial,plan.filename,plan.row_no
 FROM bulk_trip_plan plan JOIN public.trip trip ON trip.train_id=plan.train_id AND trip.departure_datetime=plan.dep;
 CREATE UNIQUE INDEX ON bulk_trip(n);
-INSERT INTO rail_synthetic.trip_source (trip_id,filename,row_no)
-SELECT trip_id,filename,row_no FROM bulk_trip;
 INSERT INTO public."User" (mobile_number,email,first_name,last_name)
 SELECT 'SYNTH-{token}-USER-' || n,'synth-{token}-' || n || '@example.invalid','Synthetic','User'
 FROM generate_series(1,{args.users}) series(n);

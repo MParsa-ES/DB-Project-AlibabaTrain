@@ -5,7 +5,7 @@ DECLARE entry record;
 BEGIN
     FOR entry IN
         SELECT schemaname, tablename FROM pg_catalog.pg_tables
-        WHERE schemaname IN ('public','rail_real','rail_synthetic','train_stage')
+        WHERE schemaname IN ('public','rail_real','train_stage')
         ORDER BY schemaname, tablename
     LOOP
         EXECUTE format('INSERT INTO row_counts SELECT %L,%L,count(*) FROM %I.%I',

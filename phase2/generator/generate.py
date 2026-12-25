@@ -83,9 +83,6 @@ WHERE bo.order_code LIKE 'SYNTH-{token}-%';
 INSERT INTO payment_transaction (order_id, transaction_type, payment_method, amount, tracking_ref)
 SELECT order_id, 'PAYMENT', 'GATEWAY', total_amount, order_code
 FROM booking_order WHERE order_code LIKE 'SYNTH-{token}-%';
-INSERT INTO rail_synthetic.order_source (order_id, filename, row_no)
-SELECT bo.order_id, source.filename, source.row_no FROM synthetic_batch source
-JOIN booking_order bo ON bo.order_code = 'SYNTH-{token}-' || source.n;
 COMMIT;
 """
     args.output.parent.mkdir(parents=True, exist_ok=True)
