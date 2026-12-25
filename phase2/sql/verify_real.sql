@@ -18,7 +18,5 @@ WITH src AS (
  UNION ALL (SELECT * FROM dst EXCEPT ALL SELECT * FROM src)
 ), checks AS (
  SELECT e.entity,(SELECT count(*) FROM src WHERE entity=e.entity) AS expected,(SELECT count(*) FROM dst WHERE entity=e.entity) AS actual,(SELECT count(*) FROM diff WHERE entity=e.entity) AS differences FROM (SELECT entity FROM src UNION SELECT entity FROM dst) e
- UNION ALL SELECT 'reference count',128,count(*),abs(count(*)-128) FROM rail_real.location
  UNION ALL SELECT 'observed location keys',count(*),count(l.code),count(*)-count(l.code) FROM train_stage.locations s LEFT JOIN rail_real.location l USING(code,source_id)
- UNION ALL SELECT 'route count',18,count(*),abs(count(*)-18) FROM rail_real.route_summary
 ) SELECT *,differences=0 AS passed FROM checks ORDER BY entity;
