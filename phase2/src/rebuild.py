@@ -22,7 +22,7 @@ def main():
         parser.error('Require 1 <= orders <= 2000000, 1 <= users <= orders, and 1 <= trains <= 10000')
 
     psql = [args.psql, '-X', '-v', 'ON_ERROR_STOP=1', '-d', args.database]
-    check = "SELECT EXISTS (SELECT 1 FROM pg_namespace WHERE nspname IN ('rail_real','rail_synthetic','train_stage')) OR EXISTS (SELECT 1 FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='public' AND c.relkind IN ('r','p','v','m','f','S'));"
+    check = "SELECT EXISTS (SELECT 1 FROM pg_namespace WHERE nspname IN ('rail_real','train_stage')) OR EXISTS (SELECT 1 FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='public' AND c.relkind IN ('r','p','v','m','f','S'));"
     occupied = subprocess.run(psql + ['-At', '-c', check], cwd=ROOT, check=True, capture_output=True, text=True).stdout.strip()
     if occupied != 'f':
         parser.exit(1, 'The target database is not empty; no files were generated and no database changes were made.\n')
@@ -36,9 +36,9 @@ def main():
         subprocess.run(psql + ['-f', str(ROOT / 'phase2' / 'sql' / script)], cwd=ROOT, check=True)
 
     if not args.real_only:
-        subprocess.run([sys.executable, str(ROOT / 'phase2' / 'generator' / 'generate_bulk.py'),
+        subprocess.run([sys.executable, str(ROOT / 'phase2' / 'generator' / 'generate.py'),
                         '--orders', str(args.orders), '--users', str(args.users), '--trains', str(args.trains)], cwd=ROOT, check=True)
-        subprocess.run(psql + ['-f', str(ROOT / 'phase2' / 'data' / 'processed' / 'synthetic_bulk.sql')], cwd=ROOT, check=True)
+        subprocess.run(psql + ['-f', str(ROOT / 'phase2' / 'sql' / 'load_synthetic.sql')], cwd=ROOT, check=True)
     subprocess.run(psql + ['-f', str(ROOT / 'phase2' / 'sql' / 'count_rows.sql')], cwd=ROOT, check=True)
 
 

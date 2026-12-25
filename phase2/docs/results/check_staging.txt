@@ -1,0 +1,20 @@
+               metric               |       result        
+------------------------------------+---------------------
+ database                           | postgres
+ distinct observed offers           | 1616
+ distinct routes                    | 18
+ distinct wagon type codes          | 79
+ first departure                    | 2026-12-24 22:20:00
+ last departure                     | 2027-01-22 02:30:00
+ missing price or availability      | 0
+ negative price or availability     | 0
+ offers without matching wagon code | 0
+ offers without observations        | 0
+ public.trip present                | true
+ raw observations                   | 1687
+ repeated observations              | 71
+ same origin and destination        | 0
+ trips without offers               | 0
+ wagon codes with multiple names    | 0
+(16 rows)
+

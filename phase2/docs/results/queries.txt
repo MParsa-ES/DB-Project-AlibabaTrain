@@ -1,0 +1,775 @@
+Q1_segments
+ segments | routes |   first_departure   |   last_departure    
+----------+--------+---------------------+---------------------
+     2550 |    561 | 2026-12-24 22:20:00 | 2027-02-26 03:08:00
+(1 row)
+
+Q2_routes
+    origin     |  destination  | segments | offers | observations 
+---------------+---------------+----------+--------+--------------
+ MHD           | THR           |      651 |    729 |          967
+ THR           | MHD           |      347 |    417 |          714
+ THR           | AZD           |      194 |    248 |          342
+ AZD           | THR           |      162 |    190 |          298
+ THR           | KER           |       66 |    122 |          144
+ THR           | BND           |       61 |     98 |          118
+ THR           | QUM           |       97 |     97 |          129
+ IFN           | MHD           |       83 |     84 |          143
+ AWZ           | THR           |       60 |     65 |           85
+ THR           | AWZ           |       62 |     62 |           83
+ THR           | AJK           |       45 |     45 |           60
+ THR           | IFN           |       29 |     29 |           39
+ THR           | TBZ           |       24 |     29 |           45
+ THR           | SYZ           |       20 |     24 |           38
+ MHD           | AZD           |       12 |     20 |           24
+ THR           | ADU           |        8 |      8 |           11
+ THR           | OMH           |        4 |      6 |            7
+ MHD           | SYZ           |        4 |      5 |            6
+ AFZ           | THR           |        2 |      3 |            7
+ AHMADABAD     | THR           |        2 |      3 |            7
+ AJABSHIR      | THR           |        2 |      3 |            7
+ ALVAND        | THR           |        2 |      3 |            7
+ MHD           | AHMADABAD     |        2 |      3 |            7
+ MHD           | AJABSHIR      |        2 |      3 |            7
+ MHD           | ALVAND        |        2 |      3 |            7
+ MHD           | AMRAVAN       |        2 |      3 |            7
+ THR           | ABGARM        |        2 |      3 |            8
+ THR           | ABNIL         |        2 |      3 |            8
+ THR           | ABYEK         |        2 |      3 |            8
+ THR           | ACP           |        2 |      3 |            8
+ THR           | AMREVAN       |        2 |      3 |            7
+ THR           | ANDMESHK      |        2 |      3 |            7
+ THR           | ARDKAN        |        2 |      3 |            7
+ THR           | ARSANJAN      |        2 |      3 |            7
+ THR           | ATASHBAG      |        2 |      3 |            7
+ THR           | AZADVAR       |        2 |      3 |            7
+ THR           | AZNA          |        2 |      3 |            7
+ THR           | BADROOD       |        2 |      3 |            7
+ THR           | BAFGH         |        2 |      3 |            7
+ THR           | BAHABAD       |        2 |      3 |            7
+ THR           | BAKRAN        |        2 |      3 |            7
+ ABADEH        | MHD           |        1 |      2 |            5
+ ABGARM        | MHD           |        1 |      2 |            5
+ ABNIL         | MHD           |        1 |      2 |            5
+ ABYEK         | MHD           |        1 |      2 |            5
+ ACP           | MHD           |        1 |      2 |            5
+ AMRAVAN       | MHD           |        1 |      2 |            5
+ AMREVAN       | MHD           |        1 |      2 |            5
+ ANDMESHK      | MHD           |        1 |      2 |            5
+ ARDKAN        | MHD           |        1 |      2 |            5
+ ARSANJAN      | MHD           |        1 |      2 |            5
+ ATASHBAG      | MHD           |        1 |      2 |            5
+ AZADVAR       | MHD           |        1 |      2 |            5
+ AZNA          | MHD           |        1 |      2 |            5
+ BADROOD       | MHD           |        1 |      2 |            5
+ BAFGH         | MHD           |        1 |      2 |            5
+ BAHABAD       | MHD           |        1 |      2 |            5
+ IFN           | ABADEH        |        1 |      2 |            5
+ IFN           | AFZ           |        1 |      2 |            5
+ JOLFA         | THR           |        2 |      2 |            4
+ JOVIN         | THR           |        2 |      2 |            4
+ JWN           | THR           |        2 |      2 |            4
+ KARBALA       | THR           |        2 |      2 |            4
+ KARUN         | THR           |        2 |      2 |            4
+ KASHAN        | THR           |        2 |      2 |            4
+ KERSHAH       | THR           |        2 |      2 |            4
+ KHAF          | THR           |        2 |      2 |            4
+ KHORAMDR      | THR           |        2 |      2 |            4
+ KHORASAN      | THR           |        2 |      2 |            4
+ MHD           | JAJARM        |        2 |      2 |            4
+ MHD           | JMKRN         |        2 |      2 |            4
+ MHD           | JOLFA         |        2 |      2 |            4
+ QKC           | THR           |        2 |      2 |            5
+ SNNDJ         | THR           |        2 |      2 |            5
+ SOLMAS        | THR           |        2 |      2 |            5
+ SRY           | THR           |        2 |      2 |            5
+ SYJ           | THR           |        2 |      2 |            5
+ TAKESTAN      | THR           |        2 |      2 |            5
+ TANGHAFT      | THR           |        2 |      2 |            5
+ TAPESFID      | THR           |        2 |      2 |            5
+ TARBIATMOALEM | THR           |        2 |      2 |            5
+ THR           | BIABANAK      |        2 |      2 |            5
+ THR           | BISHE         |        2 |      2 |            5
+ THR           | BJSTAN        |        2 |      2 |            5
+ THR           | BNDTRKMN      |        2 |      2 |            5
+ THR           | BOSTANABAD    |        2 |      2 |            5
+ THR           | BXR           |        2 |      2 |            5
+ THR           | CHAMSNGR      |        2 |      2 |            5
+ THR           | CKT           |        2 |      2 |            5
+ THR           | DAMGHAN       |        2 |      2 |            5
+ THR           | DORUD         |        2 |      2 |            5
+ THR           | EGHLID        |        2 |      2 |            5
+ THR           | ESFRYN        |        2 |      2 |            5
+ THR           | ESLMSHAR      |        2 |      2 |            5
+ THR           | EVARAMIN      |        2 |      2 |            5
+ THR           | FAHRAJ        |        2 |      2 |            5
+ THR           | FIROUZAN      |        2 |      2 |            5
+ THR           | FIRUZKUH      |        2 |      2 |            5
+ THR           | GARMSAR       |        2 |      2 |            5
+ THR           | GBT           |        2 |      2 |            5
+ THR           | GHAEMSHR      |        2 |      2 |            5
+ THR           | GZW           |        2 |      2 |            5
+ THR           | HAFTTAPE      |        2 |      2 |            5
+ THR           | HASHTGER      |        2 |      2 |            5
+ THR           | HMD           |        2 |      2 |            5
+ THR           | KHORMSHR      |        2 |      2 |            5
+ THR           | KHS           |        2 |      2 |            5
+ THR           | KHT           |        2 |      2 |            5
+ THR           | MAHABAD       |        2 |      2 |            5
+ THR           | MAHSHAHR      |        2 |      2 |            5
+ THR           | MALAYER       |        2 |      2 |            5
+ THR           | MARAGEH       |        2 |      2 |            5
+ THR           | MARVDASHT     |        2 |      2 |            5
+ THR           | MEHRIZ        |        2 |      2 |            5
+ ABADEH        | AZD           |        1 |      1 |            3
+ ABADEH        | THR           |        1 |      1 |            2
+ ABGARM        | AZD           |        1 |      1 |            3
+ ABGARM        | THR           |        1 |      1 |            2
+ ABNIL         | AZD           |        1 |      1 |            3
+ ABNIL         | THR           |        1 |      1 |            2
+ ABYEK         | AZD           |        1 |      1 |            3
+ ABYEK         | THR           |        1 |      1 |            2
+ ACP           | AZD           |        1 |      1 |            3
+ ACP           | THR           |        1 |      1 |            2
+ AFZ           | AZD           |        1 |      1 |            3
+ AHMADABAD     | AZD           |        1 |      1 |            2
+ AJABSHIR      | AZD           |        1 |      1 |            2
+ ALVAND        | AZD           |        1 |      1 |            2
+ AMRAVAN       | AZD           |        1 |      1 |            2
+ AMRAVAN       | THR           |        1 |      1 |            2
+ AMREVAN       | AZD           |        1 |      1 |            2
+ AMREVAN       | THR           |        1 |      1 |            2
+ ANDMESHK      | AZD           |        1 |      1 |            2
+ ANDMESHK      | THR           |        1 |      1 |            2
+ ARDKAN        | AZD           |        1 |      1 |            2
+ ARDKAN        | THR           |        1 |      1 |            2
+ ARSANJAN      | AZD           |        1 |      1 |            2
+ ARSANJAN      | THR           |        1 |      1 |            2
+ ATASHBAG      | AZD           |        1 |      1 |            2
+ ATASHBAG      | THR           |        1 |      1 |            2
+ AWZ           | JOVIN         |        1 |      1 |            2
+ AWZ           | JWN           |        1 |      1 |            2
+ AWZ           | KARBALA       |        1 |      1 |            2
+ AWZ           | KARUN         |        1 |      1 |            2
+ AWZ           | KASHAN        |        1 |      1 |            2
+ AWZ           | KERSHAH       |        1 |      1 |            2
+ AWZ           | KHAF          |        1 |      1 |            2
+ AWZ           | KHORAMDR      |        1 |      1 |            2
+ AWZ           | KHORASAN      |        1 |      1 |            2
+ AWZ           | KHORMPEY      |        1 |      1 |            2
+ AZADVAR       | AZD           |        1 |      1 |            2
+ AZADVAR       | THR           |        1 |      1 |            2
+ AZD           | RASHT         |        1 |      1 |            3
+ AZD           | RAZI          |        1 |      1 |            3
+ AZD           | RUD           |        1 |      1 |            3
+ AZD           | SADATSHAHR    |        1 |      1 |            3
+ AZD           | SAFASHAHR     |        1 |      1 |            3
+ AZD           | SANKHAST      |        1 |      1 |            3
+ AZD           | SAVADKOUH     |        1 |      1 |            3
+ AZD           | SAVEH         |        1 |      1 |            3
+ AZD           | SEMNAN        |        1 |      1 |            3
+ AZD           | SEPIDASH      |        1 |      1 |            3
+ AZD           | SHAHRREZA     |        1 |      1 |            3
+ AZD           | SHARAFKHANE   |        1 |      1 |            3
+ AZD           | SHAZAND       |        1 |      1 |            3
+ AZD           | SHIRGAH       |        1 |      1 |            3
+ AZD           | SHKORD        |        1 |      1 |            3
+ AZD           | SHOSHTAR      |        1 |      1 |            3
+ AZD           | SHOUSH        |        1 |      1 |            3
+ AZD           | SIMINDSH      |        1 |      1 |            3
+ AZD           | SNNDJ         |        1 |      1 |            3
+ AZD           | SOLMAS        |        1 |      1 |            3
+ AZD           | SRY           |        1 |      1 |            3
+ AZD           | SYJ           |        1 |      1 |            3
+ AZD           | TAKESTAN      |        1 |      1 |            3
+ AZD           | TANGHAFT      |        1 |      1 |            3
+ AZD           | TAPESFID      |        1 |      1 |            3
+ AZD           | TARBIATMOALEM |        1 |      1 |            3
+ AZD           | TCX           |        1 |      1 |            3
+ AZNA          | AZD           |        1 |      1 |            2
+ AZNA          | THR           |        1 |      1 |            2
+ BADROOD       | AZD           |        1 |      1 |            2
+ BADROOD       | THR           |        1 |      1 |            2
+ BAFGH         | AZD           |        1 |      1 |            2
+ BAFGH         | THR           |        1 |      1 |            2
+ BAHABAD       | AZD           |        1 |      1 |            2
+ BAHABAD       | THR           |        1 |      1 |            2
+ BAKRAN        | AZD           |        1 |      1 |            2
+ BAKRAN        | MHD           |        1 |      1 |            3
+ BAKRAN        | THR           |        1 |      1 |            2
+ BIABANAK      | AZD           |        1 |      1 |            2
+ BIABANAK      | MHD           |        1 |      1 |            3
+ BIABANAK      | THR           |        1 |      1 |            2
+ BISHE         | AZD           |        1 |      1 |            2
+ BISHE         | MHD           |        1 |      1 |            3
+ BISHE         | THR           |        1 |      1 |            2
+ BJSTAN        | MHD           |        1 |      1 |            3
+ BJSTAN        | QUM           |        1 |      1 |            2
+ BJSTAN        | THR           |        1 |      1 |            2
+ BNDTRKMN      | MHD           |        1 |      1 |            3
+ BNDTRKMN      | QUM           |        1 |      1 |            2
+ BNDTRKMN      | THR           |        1 |      1 |            2
+ BOSTANABAD    | MHD           |        1 |      1 |            3
+ BOSTANABAD    | QUM           |        1 |      1 |            2
+ BOSTANABAD    | THR           |        1 |      1 |            2
+ BXR           | MHD           |        1 |      1 |            3
+ BXR           | QUM           |        1 |      1 |            2
+ BXR           | THR           |        1 |      1 |            2
+ CHAMSNGR      | MHD           |        1 |      1 |            3
+ CHAMSNGR      | QUM           |        1 |      1 |            2
+ CHAMSNGR      | THR           |        1 |      1 |            2
+ CKT           | MHD           |        1 |      1 |            3
+ CKT           | QUM           |        1 |      1 |            2
+ CKT           | THR           |        1 |      1 |            2
+ DAMGHAN       | MHD           |        1 |      1 |            3
+ DAMGHAN       | QUM           |        1 |      1 |            2
+ DAMGHAN       | THR           |        1 |      1 |            2
+ DORUD         | MHD           |        1 |      1 |            3
+ DORUD         | QUM           |        1 |      1 |            2
+ DORUD         | THR           |        1 |      1 |            2
+ EGHLID        | MHD           |        1 |      1 |            3
+ EGHLID        | QUM           |        1 |      1 |            2
+ EGHLID        | THR           |        1 |      1 |            2
+ ESFRYN        | MHD           |        1 |      1 |            3
+ ESFRYN        | QUM           |        1 |      1 |            2
+ ESFRYN        | THR           |        1 |      1 |            2
+ ESLMSHAR      | MHD           |        1 |      1 |            3
+ ESLMSHAR      | QUM           |        1 |      1 |            2
+ ESLMSHAR      | THR           |        1 |      1 |            2
+ EVARAMIN      | MHD           |        1 |      1 |            3
+ EVARAMIN      | QUM           |        1 |      1 |            2
+ EVARAMIN      | THR           |        1 |      1 |            2
+ FAHRAJ        | MHD           |        1 |      1 |            3
+ FAHRAJ        | QUM           |        1 |      1 |            2
+ FAHRAJ        | THR           |        1 |      1 |            2
+ FIROUZAN      | MHD           |        1 |      1 |            3
+ FIROUZAN      | QUM           |        1 |      1 |            2
+ FIROUZAN      | THR           |        1 |      1 |            2
+ FIRUZKUH      | MHD           |        1 |      1 |            3
+ FIRUZKUH      | QUM           |        1 |      1 |            2
+ FIRUZKUH      | THR           |        1 |      1 |            2
+ GARMSAR       | MHD           |        1 |      1 |            3
+ GARMSAR       | QUM           |        1 |      1 |            2
+ GARMSAR       | THR           |        1 |      1 |            2
+ GBT           | MHD           |        1 |      1 |            3
+ GBT           | QUM           |        1 |      1 |            2
+ GBT           | THR           |        1 |      1 |            2
+ GHAEMSHR      | IFN           |        1 |      1 |            2
+ GHAEMSHR      | MHD           |        1 |      1 |            3
+ GHAEMSHR      | THR           |        1 |      1 |            2
+ GZW           | IFN           |        1 |      1 |            2
+ GZW           | MHD           |        1 |      1 |            3
+ GZW           | THR           |        1 |      1 |            2
+ HAFTTAPE      | IFN           |        1 |      1 |            2
+ HAFTTAPE      | MHD           |        1 |      1 |            3
+ HAFTTAPE      | THR           |        1 |      1 |            2
+ HASHTGER      | IFN           |        1 |      1 |            2
+ HASHTGER      | MHD           |        1 |      1 |            3
+ HASHTGER      | THR           |        1 |      1 |            2
+ HMD           | MHD           |        1 |      1 |            3
+ HMD           | SYZ           |        1 |      1 |            2
+ HMD           | THR           |        1 |      1 |            2
+ IFN           | MEYBOD        |        1 |      1 |            3
+ IFN           | MHMADIE       |        1 |      1 |            3
+ IFN           | MIANDOAB      |        1 |      1 |            3
+ IFN           | MIANEH        |        1 |      1 |            3
+ IFN           | MOBARAKEBAFGH |        1 |      1 |            3
+ IFN           | NAEEN         |        1 |      1 |            3
+ IFN           | NAKHJAVAN     |        1 |      1 |            3
+ IFN           | NEGAB         |        1 |      1 |            3
+ IFN           | NEYSHABR      |        1 |      1 |            3
+ IFN           | PARAND        |        1 |      1 |            3
+ IFN           | PISHVA        |        1 |      1 |            3
+ IFN           | POLSEFID      |        1 |      1 |            3
+ IFN           | QKC           |        1 |      1 |            3
+ JAJARM        | AZD           |        1 |      1 |            2
+ JAJARM        | MHD           |        1 |      1 |            3
+ JAJARM        | THR           |        1 |      1 |            2
+ JMKRN         | AZD           |        1 |      1 |            2
+ JMKRN         | MHD           |        1 |      1 |            3
+ JMKRN         | THR           |        1 |      1 |            2
+ JOLFA         | MHD           |        1 |      1 |            3
+ JOVIN         | MHD           |        1 |      1 |            3
+ JWN           | MHD           |        1 |      1 |            3
+ KARBALA       | MHD           |        1 |      1 |            3
+ KARUN         | MHD           |        1 |      1 |            3
+ KASHAN        | MHD           |        1 |      1 |            3
+ KERSHAH       | MHD           |        1 |      1 |            3
+ KHAF          | MHD           |        1 |      1 |            3
+ KHORAMDR      | MHD           |        1 |      1 |            3
+ KHORASAN      | MHD           |        1 |      1 |            3
+ KHORMPEY      | AWZ           |        1 |      1 |            2
+ KHORMPEY      | MHD           |        1 |      1 |            3
+ KHORMPEY      | THR           |        1 |      1 |            2
+ KHORMSHR      | AWZ           |        1 |      1 |            2
+ KHORMSHR      | MHD           |        1 |      1 |            3
+ KHORMSHR      | THR           |        1 |      1 |            2
+ KHS           | AWZ           |        1 |      1 |            2
+ KHS           | TBZ           |        1 |      1 |            3
+ KHS           | THR           |        1 |      1 |            2
+ KHT           | AWZ           |        1 |      1 |            2
+ KHT           | TBZ           |        1 |      1 |            3
+ KHT           | THR           |        1 |      1 |            2
+ MAHABAD       | AWZ           |        1 |      1 |            2
+ MAHABAD       | TBZ           |        1 |      1 |            3
+ MAHABAD       | THR           |        1 |      1 |            2
+ MAHSHAHR      | AWZ           |        1 |      1 |            2
+ MAHSHAHR      | TBZ           |        1 |      1 |            3
+ MAHSHAHR      | THR           |        1 |      1 |            2
+ MALAYER       | AWZ           |        1 |      1 |            2
+ MALAYER       | SYZ           |        1 |      1 |            3
+ MALAYER       | THR           |        1 |      1 |            2
+ MARAGEH       | AWZ           |        1 |      1 |            2
+ MARAGEH       | SYZ           |        1 |      1 |            3
+ MARAGEH       | THR           |        1 |      1 |            2
+ MARVDASHT     | AWZ           |        1 |      1 |            2
+ MARVDASHT     | SYZ           |        1 |      1 |            3
+ MARVDASHT     | THR           |        1 |      1 |            2
+ MEHRIZ        | AWZ           |        1 |      1 |            2
+ MEHRIZ        | MHD           |        1 |      1 |            3
+ MEHRIZ        | THR           |        1 |      1 |            2
+ MEYBOD        | BND           |        1 |      1 |            2
+ MEYBOD        | MHD           |        1 |      1 |            3
+ MEYBOD        | THR           |        1 |      1 |            2
+ MHD           | ABADEH        |        1 |      1 |            2
+ MHD           | ABGARM        |        1 |      1 |            2
+ MHD           | ABNIL         |        1 |      1 |            2
+ MHD           | ABYEK         |        1 |      1 |            2
+ MHD           | ACP           |        1 |      1 |            2
+ MHD           | AFZ           |        1 |      1 |            2
+ MHD           | AMREVAN       |        1 |      1 |            2
+ MHD           | ANDMESHK      |        1 |      1 |            2
+ MHD           | ARDKAN        |        1 |      1 |            2
+ MHD           | ARSANJAN      |        1 |      1 |            2
+ MHD           | ATASHBAG      |        1 |      1 |            2
+ MHD           | AZADVAR       |        1 |      1 |            2
+ MHD           | AZNA          |        1 |      1 |            2
+ MHD           | BADROOD       |        1 |      1 |            2
+ MHD           | BAFGH         |        1 |      1 |            2
+ MHD           | BAHABAD       |        1 |      1 |            2
+ MHD           | BAKRAN        |        1 |      1 |            2
+ MHD           | BIABANAK      |        1 |      1 |            2
+ MHD           | BISHE         |        1 |      1 |            2
+ MHD           | BJSTAN        |        1 |      1 |            2
+ MHD           | BNDTRKMN      |        1 |      1 |            2
+ MHD           | BOSTANABAD    |        1 |      1 |            2
+ MHD           | BXR           |        1 |      1 |            2
+ MHD           | CHAMSNGR      |        1 |      1 |            2
+ MHD           | CKT           |        1 |      1 |            2
+ MHD           | DAMGHAN       |        1 |      1 |            2
+ MHD           | DORUD         |        1 |      1 |            2
+ MHD           | EGHLID        |        1 |      1 |            2
+ MHD           | ESFRYN        |        1 |      1 |            2
+ MHD           | ESLMSHAR      |        1 |      1 |            2
+ MHD           | EVARAMIN      |        1 |      1 |            2
+ MHD           | FAHRAJ        |        1 |      1 |            2
+ MHD           | FIROUZAN      |        1 |      1 |            2
+ MHD           | FIRUZKUH      |        1 |      1 |            2
+ MHD           | GARMSAR       |        1 |      1 |            2
+ MHD           | GBT           |        1 |      1 |            2
+ MHD           | GHAEMSHR      |        1 |      1 |            2
+ MHD           | GZW           |        1 |      1 |            2
+ MHD           | HAFTTAPE      |        1 |      1 |            2
+ MHD           | HASHTGER      |        1 |      1 |            2
+ MHD           | HMD           |        1 |      1 |            2
+ MHD           | JOVIN         |        1 |      1 |            2
+ MHD           | JWN           |        1 |      1 |            2
+ MHD           | KARBALA       |        1 |      1 |            2
+ MHD           | KARUN         |        1 |      1 |            2
+ MHD           | KASHAN        |        1 |      1 |            2
+ MHD           | KERSHAH       |        1 |      1 |            2
+ MHD           | KHAF          |        1 |      1 |            2
+ MHD           | KHORAMDR      |        1 |      1 |            2
+ MHD           | KHORASAN      |        1 |      1 |            2
+ MHD           | KHORMPEY      |        1 |      1 |            2
+ MHD           | KHORMSHR      |        1 |      1 |            2
+ MHD           | KHS           |        1 |      1 |            2
+ MHD           | KHT           |        1 |      1 |            2
+ MHD           | MAHABAD       |        1 |      1 |            2
+ MHD           | MAHSHAHR      |        1 |      1 |            2
+ MHD           | MALAYER       |        1 |      1 |            2
+ MHD           | MARAGEH       |        1 |      1 |            2
+ MHD           | MARVDASHT     |        1 |      1 |            2
+ MHD           | MEHRIZ        |        1 |      1 |            2
+ MHD           | MEYBOD        |        1 |      1 |            2
+ MHD           | MHMADIE       |        1 |      1 |            2
+ MHD           | MIANDOAB      |        1 |      1 |            2
+ MHD           | MIANEH        |        1 |      1 |            2
+ MHD           | MOBARAKEBAFGH |        1 |      1 |            2
+ MHD           | NAEEN         |        1 |      1 |            2
+ MHD           | NAKHJAVAN     |        1 |      1 |            2
+ MHD           | NEGAB         |        1 |      1 |            2
+ MHD           | NEYSHABR      |        1 |      1 |            2
+ MHD           | PARAND        |        1 |      1 |            2
+ MHD           | PISHVA        |        1 |      1 |            2
+ MHD           | POLSEFID      |        1 |      1 |            2
+ MHD           | QKC           |        1 |      1 |            2
+ MHD           | RASHT         |        1 |      1 |            2
+ MHD           | SOLMAS        |        1 |      1 |            2
+ MHD           | SRY           |        1 |      1 |            2
+ MHD           | SYJ           |        1 |      1 |            2
+ MHD           | TAKESTAN      |        1 |      1 |            2
+ MHD           | TANGHAFT      |        1 |      1 |            2
+ MHD           | TAPESFID      |        1 |      1 |            2
+ MHD           | TARBIATMOALEM |        1 |      1 |            2
+ MHD           | TCX           |        1 |      1 |            2
+ MHD           | TRBTHDR       |        1 |      1 |            2
+ MHD           | VAN           |        1 |      1 |            2
+ MHD           | VARAMIN       |        1 |      1 |            2
+ MHD           | VERESK        |        1 |      1 |            2
+ MHD           | ZAH           |        1 |      1 |            2
+ MHD           | ZARAND        |        1 |      1 |            2
+ MHD           | ZARINDSH      |        1 |      1 |            2
+ MHD           | ZAVRE         |        1 |      1 |            2
+ MHMADIE       | BND           |        1 |      1 |            2
+ MHMADIE       | MHD           |        1 |      1 |            3
+ MHMADIE       | THR           |        1 |      1 |            2
+ MIANDOAB      | BND           |        1 |      1 |            2
+ MIANDOAB      | MHD           |        1 |      1 |            3
+ MIANDOAB      | THR           |        1 |      1 |            2
+ MIANEH        | BND           |        1 |      1 |            2
+ MIANEH        | MHD           |        1 |      1 |            3
+ MIANEH        | THR           |        1 |      1 |            2
+ MOBARAKEBAFGH | BND           |        1 |      1 |            2
+ MOBARAKEBAFGH | MHD           |        1 |      1 |            3
+ MOBARAKEBAFGH | THR           |        1 |      1 |            2
+ NAEEN         | BND           |        1 |      1 |            2
+ NAEEN         | MHD           |        1 |      1 |            3
+ NAEEN         | THR           |        1 |      1 |            2
+ NAKHJAVAN     | BND           |        1 |      1 |            2
+ NAKHJAVAN     | MHD           |        1 |      1 |            3
+ NAKHJAVAN     | THR           |        1 |      1 |            2
+ NEGAB         | BND           |        1 |      1 |            2
+ NEGAB         | MHD           |        1 |      1 |            3
+ NEGAB         | THR           |        1 |      1 |            2
+ NEYSHABR      | BND           |        1 |      1 |            2
+ NEYSHABR      | MHD           |        1 |      1 |            3
+ NEYSHABR      | THR           |        1 |      1 |            2
+ PARAND        | BND           |        1 |      1 |            2
+ PARAND        | MHD           |        1 |      1 |            3
+ PARAND        | THR           |        1 |      1 |            2
+ PISHVA        | BND           |        1 |      1 |            2
+ PISHVA        | MHD           |        1 |      1 |            3
+ PISHVA        | THR           |        1 |      1 |            2
+ POLSEFID      | KER           |        1 |      1 |            2
+ POLSEFID      | MHD           |        1 |      1 |            3
+ POLSEFID      | THR           |        1 |      1 |            2
+ QKC           | KER           |        1 |      1 |            2
+ RASHT         | KER           |        1 |      1 |            2
+ RASHT         | THR           |        1 |      1 |            3
+ RAZI          | KER           |        1 |      1 |            2
+ RAZI          | THR           |        1 |      1 |            3
+ RUD           | KER           |        1 |      1 |            2
+ RUD           | THR           |        1 |      1 |            3
+ SADATSHAHR    | KER           |        1 |      1 |            2
+ SADATSHAHR    | THR           |        1 |      1 |            3
+ SAFASHAHR     | KER           |        1 |      1 |            2
+ SAFASHAHR     | THR           |        1 |      1 |            3
+ SANKHAST      | KER           |        1 |      1 |            2
+ SANKHAST      | THR           |        1 |      1 |            3
+ SAVADKOUH     | KER           |        1 |      1 |            2
+ SAVADKOUH     | THR           |        1 |      1 |            3
+ SAVEH         | KER           |        1 |      1 |            2
+ SAVEH         | THR           |        1 |      1 |            3
+ SEMNAN        | KER           |        1 |      1 |            2
+ SEMNAN        | THR           |        1 |      1 |            3
+ SEPIDASH      | AJK           |        1 |      1 |            2
+ SEPIDASH      | THR           |        1 |      1 |            3
+ SHAHRREZA     | AJK           |        1 |      1 |            2
+ SHAHRREZA     | THR           |        1 |      1 |            3
+ SHARAFKHANE   | AJK           |        1 |      1 |            2
+ SHARAFKHANE   | THR           |        1 |      1 |            3
+ SHAZAND       | AJK           |        1 |      1 |            2
+ SHAZAND       | THR           |        1 |      1 |            3
+ SHIRGAH       | AJK           |        1 |      1 |            2
+ SHIRGAH       | THR           |        1 |      1 |            3
+ SHKORD        | AJK           |        1 |      1 |            2
+ SHKORD        | THR           |        1 |      1 |            3
+ SHOSHTAR      | AJK           |        1 |      1 |            2
+ SHOSHTAR      | THR           |        1 |      1 |            3
+ SHOUSH        | ADU           |        1 |      1 |            2
+ SHOUSH        | THR           |        1 |      1 |            3
+ SIMINDSH      | OMH           |        1 |      1 |            2
+ SIMINDSH      | THR           |        1 |      1 |            3
+ TCX           | AZD           |        1 |      1 |            3
+ TCX           | THR           |        1 |      1 |            2
+ THR           | ABADEH        |        1 |      1 |            3
+ THR           | AFZ           |        1 |      1 |            3
+ THR           | AHMADABAD     |        1 |      1 |            2
+ THR           | AJABSHIR      |        1 |      1 |            2
+ THR           | ALVAND        |        1 |      1 |            2
+ THR           | AMRAVAN       |        1 |      1 |            2
+ THR           | JAJARM        |        1 |      1 |            3
+ THR           | JMKRN         |        1 |      1 |            3
+ THR           | JOLFA         |        1 |      1 |            3
+ THR           | JOVIN         |        1 |      1 |            3
+ THR           | JWN           |        1 |      1 |            3
+ THR           | KARBALA       |        1 |      1 |            3
+ THR           | KARUN         |        1 |      1 |            3
+ THR           | KASHAN        |        1 |      1 |            3
+ THR           | KERSHAH       |        1 |      1 |            3
+ THR           | KHAF          |        1 |      1 |            3
+ THR           | KHORAMDR      |        1 |      1 |            3
+ THR           | KHORASAN      |        1 |      1 |            3
+ THR           | KHORMPEY      |        1 |      1 |            3
+ THR           | MEYBOD        |        1 |      1 |            2
+ THR           | MHMADIE       |        1 |      1 |            2
+ THR           | MIANDOAB      |        1 |      1 |            2
+ THR           | MIANEH        |        1 |      1 |            2
+ THR           | MOBARAKEBAFGH |        1 |      1 |            2
+ THR           | NAEEN         |        1 |      1 |            2
+ THR           | NAKHJAVAN     |        1 |      1 |            2
+ THR           | NEGAB         |        1 |      1 |            2
+ THR           | NEYSHABR      |        1 |      1 |            2
+ THR           | PARAND        |        1 |      1 |            2
+ THR           | PISHVA        |        1 |      1 |            2
+ THR           | POLSEFID      |        1 |      1 |            2
+ THR           | QKC           |        1 |      1 |            2
+ THR           | RASHT         |        1 |      1 |            2
+ THR           | RAZI          |        1 |      1 |            2
+ THR           | RUD           |        1 |      1 |            2
+ THR           | SADATSHAHR    |        1 |      1 |            2
+ THR           | SAFASHAHR     |        1 |      1 |            2
+ THR           | SANKHAST      |        1 |      1 |            2
+ THR           | SAVADKOUH     |        1 |      1 |            2
+ THR           | SAVEH         |        1 |      1 |            2
+ THR           | SEMNAN        |        1 |      1 |            2
+ THR           | SEPIDASH      |        1 |      1 |            2
+ THR           | SHAHRREZA     |        1 |      1 |            2
+ THR           | SHARAFKHANE   |        1 |      1 |            2
+ THR           | SHAZAND       |        1 |      1 |            2
+ THR           | SHIRGAH       |        1 |      1 |            2
+ THR           | SHKORD        |        1 |      1 |            2
+ THR           | SHOSHTAR      |        1 |      1 |            2
+ THR           | SHOUSH        |        1 |      1 |            2
+ THR           | SIMINDSH      |        1 |      1 |            2
+ THR           | SNNDJ         |        1 |      1 |            2
+ THR           | TRBTHDR       |        1 |      1 |            3
+ THR           | VAN           |        1 |      1 |            3
+ THR           | VARAMIN       |        1 |      1 |            3
+ THR           | VERESK        |        1 |      1 |            3
+ THR           | ZAH           |        1 |      1 |            3
+ THR           | ZARAND        |        1 |      1 |            3
+ THR           | ZARINDSH      |        1 |      1 |            3
+ THR           | ZAVRE         |        1 |      1 |            3
+ TRBTHDR       | AZD           |        1 |      1 |            3
+ TRBTHDR       | THR           |        1 |      1 |            2
+ VAN           | AZD           |        1 |      1 |            3
+ VAN           | THR           |        1 |      1 |            2
+ VARAMIN       | AZD           |        1 |      1 |            3
+ VARAMIN       | THR           |        1 |      1 |            2
+ VERESK        | AZD           |        1 |      1 |            3
+ VERESK        | THR           |        1 |      1 |            2
+ ZAH           | AZD           |        1 |      1 |            3
+ ZAH           | THR           |        1 |      1 |            2
+ ZARAND        | AZD           |        1 |      1 |            3
+ ZARAND        | THR           |        1 |      1 |            2
+ ZARINDSH      | AZD           |        1 |      1 |            3
+ ZARINDSH      | THR           |        1 |      1 |            2
+ ZAVRE         | AZD           |        1 |      1 |            3
+ ZAVRE         | THR           |        1 |      1 |            2
+(561 rows)
+
+Q3_companies
+   company_name    | segments 
+-------------------+----------
+ رجا               |      530
+ جوپار             |      322
+ نورالرضا          |      255
+ بن ريل            |      243
+ فدک               |      240
+ ريل ترابر سبا     |      235
+ مهتاب سير جم      |      201
+ ریل سیر کوثر      |      184
+ حومه ای - گردشگری |      175
+ پارس لاریم        |      165
+(10 rows)
+
+Q4_wagons
+ code |                     name                      | offers 
+------+-----------------------------------------------+--------
+ 4394 | 3ستاره4تخته البرز                             |    144
+ 1093 | 4 ستاره اتوبوسي صبا                           |    110
+ 5441 | سه ستاره 6 تخته مهديس                         |    110
+ 5006 | 4 ستاره 4 تخته ارگ                            |    109
+ 5258 | 5 ستاره اكونومي پلاس                          |    108
+ 4862 | اتوبوسي ارم                                   |    100
+ 1006 | 4 ستاره 4 تخته غزال باپذيرايي عصرانه          |     90
+ 5312 |  3ستاره شش تخته  نگين كوير                    |     90
+ 5002 | 4 ستاره 4 تخته ارگ                            |     89
+ 4821 | 3 ستاره 6 تخته كوير                           |     86
+ 5117 | 4ستاره 4تخته آهو                              |     82
+ 2049 | 3ستاره4تخته البرز                             |     74
+ 5348 | 5 ستاره اكونومي پلاس (پذيرايي باشام يا ناهار) |     73
+ 4683 | 4 ستاره غزال.                                 |     72
+ 5316 | 4 ستاره  سالني پرديس                          |     72
+ 5309 | 3ستاره شش تخته نگين كوير                      |     71
+ 4818 | 3 ستاره 6 تخته كوير                           |     64
+ 5081 | 3ستاره 4تخته خليج فارس                        |     60
+ 5346 | 5 ستاره زمرد (باپذيرايي و شام )               |     60
+ 1310 | 4 ستاره 4 تخته غزال                           |     55
+ 4730 | 5ستاره اكونومي پلاس فدك                       |     54
+ 5213 | 5 ستاره ايران ( با پذيرايي و شام )            |     54
+ 5347 | 5 ستاره رويال ( باپذيرايي شام يا ناهار )      |     51
+ 605  | 5ستاره اكونومي پلاس فدك                       |     50
+ 5202 | سه ستاره 6 تخته پارسي                         |     48
+ 5100 | 4 ستاره 4 تخته غدير                           |     45
+ 5308 | 5 ستاره اكونومي پلاس (پذيرايي باشام يا نهار)  |     44
+ 1315 | 4 ستاره 4 تخته غزال                           |     43
+ 5505 | 4ستاره 4تخته سروش                             |     43
+ 1912 | 4ستاره4تخته غزال                              |     40
+ 5277 | 5 ستاره زندگي با شام و صبحانه.                |     39
+ 1085 | 4 ستاره 4 تخته سروش                           |     38
+ 5402 | 5 ستاره ا?ونومي پلاس (پذيرايي شام )           |     38
+ 4424 | 5 ستاره زندگي با شام (پذيرايي در كوپه)        |     37
+ 5333 | 3ستاره 6تخته پارسي                            |     36
+ 5292 | 5 ستاره رويال ( با پذيرايي عصرانه وشام )      |     35
+ 5444 | 3ستاره6تخته نگين                              |     35
+ 4800 | 4ستاره4تخته سپهر                              |     32
+ 503  | 5ستاره اكونومي پلاس فدك                       |     31
+ 5010 | 4ستاره 4 تخته عرفان                           |     30
+ 1410 | 4 ستاره غزال با پذيرايي عصرانه                |     29
+ 5131 | 4 ستاره طلائيه                                |     27
+ 5105 | 4 ستاره 4 تخته سبز نوين                       |     26
+ 5097 | 4ستاره 4 تخته غدير                            |     25
+ 5103 | 4 ستاره 4 تخته غدير                           |     22
+ 5457 | 5 ستاره زندگي با شام (پذيرايي در رستوران)     |     20
+ 4874 | 4ستاره 4تخته سرير                             |     15
+ 5399 | 5ستاره ترنج با پذيرايي و شام                  |     15
+ 4533 | 5 ستاره زندگي. با پذيرايي و شام               |     14
+ 5102 | 4 ستاره 4 تخته طلائيه                         |     14
+ 5279 | 4ستاره 4تخته آهو                              |     14
+ 5414 | 5 ستاره رويال ( باپذيرايي عصرانه و شام)       |     14
+ 1602 | 5ستاره اكونومي پلاس فدك                       |     12
+ 4750 | 4ستاره 4تخته غزال                             |     12
+ 5486 | 4ستاره 4تخته ماهان                            |     12
+ 5491 | 5 ستاره ايران (باپذيرايي وشام )               |     12
+ 5305 | 2 تخته 5 ستاره ايران (لوكس) پذيرايي باشام     |     10
+ 2050 | 3ستاره6تخته پارسي                             |      8
+ 4550 | 4ستاره 4تخته سرير                             |      8
+ 5403 | 4ستاره 4تخته اميد                             |      8
+ 5479 | 4 ستاره 4 تخته نوين                           |      8
+ 5152 | 5ستاره 4تخته ثامن                             |      7
+ 5454 | 4ستاره 4تخته سرير                             |      7
+ 1330 | 4 ستاره 4 تخته غزال                           |      6
+ 1603 | پنج ستاره فدك                                 |      6
+ 5352 | 4 ستاره 4 تخته غزال نوين                      |      6
+ 5492 | 2 تخته 5 ستاره ايران لوكس (باپذيرايي وشام )   |      6
+ 4397 | 4 ستاره4تخته سپهر                             |      5
+ 5432 | 5ستاره زندگي. با پذيرايي شام                  |      5
+ 2918 | 3ستاره 4تخته خليج فارس                        |      4
+ 5288 | 4ستاره 4تخته سرير                             |      4
+ 5397 | 3ستاره 6 تخته پارسي                           |      4
+ 5494 | 5 ستاره اكونومي پلاس (باپذيرايي شام)          |      4
+ 4751 | 5ستاره 4تخته ترنج                             |      2
+ 5335 | 4ستاره 4تخته آهو                              |      2
+ 5396 | 4ستاره 4 تخته اميد                            |      2
+ 5038 | 5ستاره اكونومي پلاس فدك-فطرس                  |      1
+ 506  | پنج ستاره فدك                                 |      1
+ 5270 | 4ستاره4تخته آهو                               |      1
+(79 rows)
+
+Q5_observations
+ observations | observed_offers | repeated_observations | min_available | max_available | min_cost_rial | max_cost_rial | missing_proposal_ids 
+--------------+-----------------+-----------------------+---------------+---------------+---------------+---------------+----------------------
+         4819 |            2940 |                  1879 |             0 |           410 |        739200 |      67233500 |                 3132
+(1 row)
+
+Q6_search
+ origin | destination |         dep         |         arr         |   company_name    | number |                     wagon                     | available | cost_rial |              filename              | row_no 
+--------+-------------+---------------------+---------------------+-------------------+--------+-----------------------------------------------+-----------+-----------+------------------------------------+--------
+ THR    | AZD         | 2026-12-24 22:20:00 | 2026-12-25 06:40:00 | ريل ترابر سبا     | 620    | 4 ستاره 4 تخته غدير                           |         0 |  14578000 | search_20261224T184018799383Z.json |      1
+ THR    | AZD         | 2026-12-24 22:20:00 | 2026-12-25 06:40:00 | ريل ترابر سبا     | 620    | 4 ستاره طلائيه                                |         0 |  12946000 | search_20261224T184018799383Z.json |      2
+ THR    | MHD         | 2026-12-25 00:15:00 | 2026-12-25 10:40:00 | رجا               | 480    | 4 ستاره 4 تخته سبز نوين                       |         0 |  21699500 | train_response.json                |     26
+ THR    | MHD         | 2026-12-25 00:15:00 | 2026-12-25 10:40:00 | رجا               | 480    | 4 ستاره 4 تخته سبز نوين                       |         0 |  21699500 | train_response_2.json              |     26
+ THR    | MHD         | 2026-12-25 01:40:00 | 2026-12-25 12:15:00 | فدک               | 198    | 5ستاره اكونومي پلاس فدك                       |         0 |  38700000 | train_response.json                |     24
+ THR    | MHD         | 2026-12-25 01:40:00 | 2026-12-25 12:15:00 | فدک               | 198    | 5ستاره اكونومي پلاس فدك                       |         0 |  38700000 | train_response_2.json              |     24
+ THR    | MHD         | 2026-12-25 02:25:00 | 2026-12-25 12:50:00 | نورالرضا          | 584    | 5 ستاره اكونومي پلاس (پذيرايي باشام يا ناهار) |        97 |  38700000 | train_response.json                |      1
+ THR    | MHD         | 2026-12-25 02:25:00 | 2026-12-25 12:50:00 | نورالرضا          | 584    | 5 ستاره اكونومي پلاس (پذيرايي باشام يا ناهار) |        94 |  38700000 | train_response_2.json              |      1
+ THR    | QUM         | 2026-12-25 05:10:00 | 2026-12-25 07:45:00 | حومه ای - گردشگری | 120    | اتوبوسي ارم                                   |       211 |    770000 | search_20261224T184029921759Z.json |      1
+ THR    | AZD         | 2026-12-25 05:35:00 | 2026-12-25 13:05:00 | رجا               | 622    | 3ستاره 4تخته خليج فارس                        |         0 |  14357500 | search_20261224T184017521524Z.json |      5
+(10 rows)
+
+Q7_details
+ details | air_conditioned | missing_capacity | non_refundable 
+---------+-----------------+------------------+----------------
+    1687 |            1687 |                0 |              0
+(1 row)
+
+Q8_promotions
+   label   | tagged_observations 
+-----------+---------------------
+ 7% تخفیف  |                 629
+ 11% تخفیف |                 357
+ 10% تخفیف |                 187
+ 6% تخفیف  |                 154
+ 9% تخفیف  |                  82
+ 8% تخفیف  |                  26
+ 5% تخفیف  |                   8
+ 13% تخفیف |                   4
+ 12% تخفیف |                   2
+ 16% تخفیف |                   2
+ 18% تخفیف |                   2
+ 25% تخفیف |                   2
+ 17% تخفیف |                   1
+ 23% تخفیف |                   1
+ 4% تخفیف  |                   1
+(15 rows)
+
+Q9_observed_stops
+ id | number | points | intermediate |                                         itinerary                                          
+----+--------+--------+--------------+--------------------------------------------------------------------------------------------
+  1 | 584    |     11 |            9 | اصفهان / بادرود / کاشان / محمدیه / تهران / سمنان / دامغان / شاهرود / نقاب / نیشابور / مشهد
+  2 | 580    |     10 |            8 | اصفهان / بادرود / کاشان / محمدیه / تهران / سمنان / شاهرود / نقاب / نیشابور / مشهد
+(2 rows)
+
+S1_trip_information
+ trip_id | origin | intermediate |       arrival_time        |      departure_time       | destination | min_hours_before | max_hours_before | penalty_percentage | online_refund_allowed 
+---------+--------+--------------+---------------------------+---------------------------+-------------+------------------+------------------+--------------------+-----------------------
+      12 | تهران  | احمدآباد     | 2027-03-24 07:05:00+03:30 | 2027-03-24 07:10:00+03:30 | بندرعباس    |                0 |                6 |              50.00 | t
+      12 | تهران  | احمدآباد     | 2027-03-24 07:05:00+03:30 | 2027-03-24 07:10:00+03:30 | بندرعباس    |                6 |               24 |              25.00 | t
+      12 | تهران  | احمدآباد     | 2027-03-24 07:05:00+03:30 | 2027-03-24 07:10:00+03:30 | بندرعباس    |               24 |          1000000 |              10.00 | t
+(3 rows)
+
+S2_my_trips
+             order_code              |            created_at            |    departure_datetime     | company_name | ticket_type | ticket_status | total_amount 
+-------------------------------------+----------------------------------+---------------------------+--------------+-------------+---------------+--------------
+ SYNTH-241cd8aa96d075b6-ORDER-400001 | 2026-12-25 21:26:26.415417+03:30 | 2027-03-19 12:20:00+03:30 | بن ريل       | ADULT       | ISSUED        |  62802500.00
+ SYNTH-241cd8aa96d075b6-ORDER-500001 | 2026-12-25 21:26:26.415417+03:30 | 2027-03-09 07:20:00+03:30 | رجا          | ADULT       | ISSUED        |  38313000.00
+ SYNTH-241cd8aa96d075b6-ORDER-200001 | 2026-12-25 21:26:26.415417+03:30 | 2027-02-20 06:10:00+03:30 | بن ريل       | ADULT       | ISSUED        |  62802500.00
+ SYNTH-241cd8aa96d075b6-ORDER-300001 | 2026-12-25 21:26:26.415417+03:30 | 2027-02-19 12:15:00+03:30 | رجا          | ADULT       | ISSUED        |  38313000.00
+ SYNTH-241cd8aa96d075b6-ORDER-100001 | 2026-12-25 21:26:26.415417+03:30 | 2027-02-01 17:10:00+03:30 | رجا          | ADULT       | ISSUED        |  38313000.00
+ SYNTH-241cd8aa96d075b6-ORDER-1      | 2026-12-25 21:26:26.415417+03:30 | 2027-01-24 00:00:00+03:30 | بن ريل       | ADULT       | ISSUED        |  62802500.00
+(6 rows)
+
+S3_passenger_book
+ first_name | last_name | birth_date | gender | nationality_type | code_suffix 
+------------+-----------+------------+--------+------------------+-------------
+ Synthetic  | Passenger | 1950-01-02 | FEMALE | IRANIAN          | 0001
+(1 row)
+
+S4_refunds
+             order_code              | ticket_status | original_payment |  returned   | penalty_amount |     transaction_time      
+-------------------------------------+---------------+------------------+-------------+----------------+---------------------------
+ SYNTH-241cd8aa96d075b6-ORDER-597775 | REFUNDED      |      27078000.00 | 20308500.00 |     6769500.00 | 2027-04-14 10:20:00+03:30
+ SYNTH-241cd8aa96d075b6-ORDER-597800 | REFUNDED      |      13539000.00 | 10154250.00 |     3384750.00 | 2027-04-14 10:20:00+03:30
+ SYNTH-241cd8aa96d075b6-ORDER-597825 | REFUNDED      |      27078000.00 | 20308500.00 |     6769500.00 | 2027-04-14 10:20:00+03:30
+ SYNTH-241cd8aa96d075b6-ORDER-592050 | REFUNDED      |      31401250.00 | 23550937.50 |     7850312.50 | 2027-04-14 04:20:00+03:30
+ SYNTH-241cd8aa96d075b6-ORDER-592025 | REFUNDED      |      62802500.00 | 47101875.00 |    15700625.00 | 2027-04-14 04:20:00+03:30
+(5 rows)
+
+S5_company_performance
+   company_name    | trips | capacity | issued | refunded | occupancy_pct | issued_sales_rial 
+-------------------+-------+----------+--------+----------+---------------+-------------------
+ نورالرضا          |  1275 |   102000 |  97875 |     4125 |         95.96 |  2646595875000.00
+ جوپار             |  1275 |   102000 |  97950 |     4050 |         96.03 |  1617371766750.00
+ بن ريل            |   750 |    60000 |  57600 |     2400 |         96.00 |  1368706232250.00
+ رجا               |   975 |    78000 |  74925 |     3075 |         96.06 |  1365479027250.00
+ ریل سیر کوثر      |   750 |    60000 |  57525 |     2475 |         95.88 |  1206743528100.00
+ ريل ترابر سبا     |   450 |    36000 |  34575 |     1425 |         96.04 |  1067691861525.00
+ پارس لاریم        |   525 |    42000 |  40425 |     1575 |         96.25 |   902561158875.00
+ فدک               |   525 |    42000 |  40200 |     1800 |         95.71 |   881245972500.00
+ حومه ای - گردشگری |   375 |    30000 |  28875 |     1125 |         96.25 |   851848369650.00
+ مهتاب سير جم      |   600 |    48000 |  46050 |     1950 |         95.94 |   733537230000.00
+(10 rows)
+

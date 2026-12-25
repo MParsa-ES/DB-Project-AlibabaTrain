@@ -1,0 +1,38 @@
+ schema_name |      table_name       | real_rows | synthetic_rows | total_rows 
+-------------+-----------------------+-----------+----------------+------------
+ public      | User                  |         0 |         100000 |     100000
+ public      | booking_order         |         0 |         600000 |     600000
+ public      | cancellation_policy   |         0 |             30 |         30
+ public      | city                  |         0 |             28 |         28
+ public      | passenger             |         0 |         100000 |     100000
+ public      | payment_transaction   |         0 |         624000 |     624000
+ public      | railway_company       |        10 |              0 |         10
+ public      | seat                  |         0 |           8000 |       8000
+ public      | station               |         0 |             28 |         28
+ public      | ticket                |         0 |         600000 |     600000
+ public      | train                 |         0 |            100 |        100
+ public      | train_coach           |         0 |            100 |        100
+ public      | trip                  |         0 |           7500 |       7500
+ public      | trip_stop             |         0 |           2500 |       2500
+ rail_real   | location              |       128 |              0 |        128
+ rail_real   | observation           |      4819 |              0 |       4819
+ rail_real   | observation_detail    |      1687 |              0 |       1687
+ rail_real   | observation_promotion |      1458 |              0 |       1458
+ rail_real   | offer                 |      2940 |              0 |       2940
+ rail_real   | promotion             |        15 |              0 |         15
+ rail_real   | segment               |      2550 |              0 |       2550
+ rail_real   | segment_stop          |        21 |              0 |         21
+ rail_real   | service               |      1274 |              0 |       1274
+ rail_real   | wagon_product         |        79 |              0 |         79
+(24 rows)
+
+ real_rows | synthetic_rows | final_rows 
+-----------+----------------+------------
+     14981 |        2042286 |    2057267
+(1 row)
+
+ staging_rows 
+--------------
+         4836
+(1 row)
+
