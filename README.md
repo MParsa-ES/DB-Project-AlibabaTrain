@@ -35,8 +35,8 @@ psql -X -v ON_ERROR_STOP=1 -d project_db -f phase2/sql/count_rows.sql
 python phase2/src/rebuild.py --database project_db
 ```
 
-- گزینهٔ `--real-only` تولید و بارگذاری داده‌های عملیاتی مصنوعی را حذف می‌کند (مجموعهٔ جست‌وجو همچنان کامل ساخته می‌شود).
-- گزینهٔ `--psql` در صورت نبود `psql` در `PATH`، مسیر فایل اجرایی آن را دریافت می‌کند.
+- گزینهٔ `real-only--` تولید و بارگذاری داده‌های عملیاتی مصنوعی را حذف می‌کند (مجموعهٔ جست‌وجو همچنان کامل ساخته می‌شود).
+- گزینهٔ `psql--` در صورت نبود `psql` در `PATH`، مسیر فایل اجرایی آن را دریافت می‌کند.
 - برای اجرای اختیاری گردآوری جدید با `phase2/src/collect_searches.py`، نصب وابستگی‌های `phase2/requirements.txt` و مرورگر Firefox متعلق به Playwright لازم است.
 
 ---
